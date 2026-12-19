@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.KurumsalArsiv" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0B2A4A</item>
+        <item name="android:windowBackground">#F4F6F9</item>
+    </style>
+</resources>
